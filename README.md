@@ -191,7 +191,7 @@ The [GitHub Actions workflow](.github/workflows/ci.yml) runs a 4-gate quality pi
 ## References
 
 - [Apache Spark 3.5 Documentation](https://spark.apache.org/docs/3.5.4/)
-- [Delta Lake 3.3 Documentation](https://docs.delta.io/3.3.0/)
+- [Delta Lake Documentation](https://docs.delta.io/latest/index.html)
 - [Spark MLlib Guide](https://spark.apache.org/docs/3.5.4/ml-guide.html)
 - [Structured Streaming Guide](https://spark.apache.org/docs/3.5.4/structured-streaming-programming-guide.html)
 - Popper, K. (1959). *The Logic of Scientific Discovery*
